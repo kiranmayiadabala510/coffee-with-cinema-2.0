@@ -1,0 +1,8 @@
+
+{
+  "name": "Coffee-with-Cinema 2.0",
+  "description": "An AI-powered storyboard and script studio that transforms story ideas into full cinematic pre-production packages including screenplays, character profiles, sound design, and storyboard images.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
